@@ -1,0 +1,27 @@
+{
+  "checkIntervalMs": 60000,
+  "services": [
+    {
+      "description": "Main ANICADE TECH website",
+      "name": "ANICADE TECH",
+      "url": "https://anicadetech.xyz"
+    },
+    {
+      "description": "ANICADE APK Store",
+      "name": "APK Store",
+      "url": "https://anicadetech.xyz/apk"
+    },
+    {
+      "description": "Anime Anicade streaming site",
+      "name": "Anime Anicade",
+      "url": "https://animeani.web.app"
+    },
+    {
+      "description": "ANICADE TECH bots page",
+      "name": "Bots",
+      "url": "https://anicadetech.xyz/bots"
+    }
+  ],
+  "timeoutMs": 10000,
+  "title": "ANICADE STATUS"
+}
